@@ -15,7 +15,7 @@ mongoose.connect(process.env.MONGODB_URI)
   })
   .catch((error) => {
     console.error('MongoDB 연결 실패:', error);
-    process.exit(1);
+    console.error('MONGODB_URI:', process.env.MONGODB_URI ? '설정됨' : '설정되지 않음');
   });
 
 // Routes
